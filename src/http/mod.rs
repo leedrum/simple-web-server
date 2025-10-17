@@ -1,6 +1,7 @@
 pub use request::Request;
-pub use query_string::{QueryString, Value as QueryStringValue};
+pub use query_string::{QueryString};
 pub use status_code::StatusCode;
+pub use response::Response;
 
 pub mod request;
 pub mod method;
