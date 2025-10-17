@@ -7,6 +7,7 @@ use std::convert::TryFrom;
 use std::error::Error;
 use std::fmt::{Formatter, Display, Debug, Result as FmtResult};
 
+#[derive(Debug)]
 pub struct Request<'buf> {
     path: &'buf str,
     query_string: Option<QueryString<'buf>>,
